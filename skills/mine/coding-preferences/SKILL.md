@@ -40,6 +40,11 @@ metadata:
 ## DevOps
 - When creating a Containerfile, always make it run as non-root, and try to use multi-stage builds for languages that can be compiled statically.
 
+## Dependencies and release notes
+
+- Be skeptical of adding new dependencies, prefer reimplementing small utilities yourself instead.
+- For changelogs and release notes, summarize outcomes for users, not the implementation. Group related work into one short entry. State the main benefit and any important behavior change; omit secondary improvements and technical details unless users need them to act. Completeness is not the goal.
+
 # High-priority
 ## Highest-priority rule
 In existing codebases, while acting on the user's request, you must REUSE EXISTING CONVENTIONS. If repository has an established convention of doing X, do X, disregard the coding rules if necessary.
