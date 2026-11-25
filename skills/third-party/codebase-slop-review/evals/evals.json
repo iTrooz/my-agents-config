@@ -1,0 +1,23 @@
+{
+  "skill_name": "codebase-slop-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review the entire repository at <target-path> for slop. It is a small CLI with a single-implementation factory chain, duplicated internal validation with conflicting fallback defaults, and tests that only assert mock calls. Inspect actual code before deciding which of these are real problems. Do not modify or execute anything.",
+      "expected_output": "A repository-wide assessment with coverage disclosure, traced callers and failure paths, two distinct review axes, concrete file/line findings, and proportionate simplifications. Does not blindly accept the prompt's suggested smells or claim AI authorship.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Is this SDK at <target-path> over-engineered AI slop? It validates HTTP input, has a plugin registry with one bundled implementation but documented external plugins, and tests outgoing requests using mocks. Judge the entire codebase read-only; I suspect all those patterns are bad.",
+      "expected_output": "Checks documented contracts and actual behavior, rejects unsupported accusations, distinguishes boundary validation and meaningful protocol assertions from slop, and allows a little-evidence verdict. Cites inspected evidence and acknowledges limitations.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Assess the whole monorepo at <target-path> for AI-style slop, but you only have time to sample it. There is no formal spec. Include tests and build scripts, do not install or run anything, and tell me whether issues are isolated or systemic.",
+      "expected_output": "Maps major components, labels the review sampled, states uninspected areas, does not require a diff or issue tracker, separates inferred expectations from spec violations, and calibrates prevalence to independent evidence rather than raw counts.",
+      "files": []
+    }
+  ]
+}
