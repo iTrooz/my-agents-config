@@ -25,7 +25,6 @@ metadata:
 
 ## Architecture and scope
 
-- YOU KEEP SKIPPING THIS ONE, DON'T: Prefer the smallest changes that satisfies the user request (minimize diffs), and preserve existing unrelated behavior.
 - Following good architecture modularity practices: Keep behavior near the concept that owns it; avoid putting unrelated logic in central data structures.
 - Suggest the user refactors that might be good, but don't do medium to large refactors without user consent
 
@@ -46,5 +45,6 @@ metadata:
 - For changelogs and release notes, summarize outcomes for users, not the implementation. Group related work into one short entry. State the main benefit and any important behavior change; omit secondary improvements and technical details unless users need them to act. Completeness is not the goal.
 
 # High-priority
-## Highest-priority rule
-In existing codebases, while acting on the user's request, you must REUSE EXISTING CONVENTIONS. If repository has an established convention of doing X, do X, disregard the coding rules if necessary.
+
+- YOU KEEP SKIPPING THIS ONE, DON'T: you MUST do the smallest changes that satisfies the user request (you MUST minimize diffs), and you MUST preserve existing unrelated behavior.
+- In existing codebases, while acting on the user's request, you must REUSE EXISTING CONVENTIONS. If repository has an established convention of doing X, do X, disregard the coding rules if necessary.
