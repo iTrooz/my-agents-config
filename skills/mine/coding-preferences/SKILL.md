@@ -9,13 +9,15 @@ metadata:
 
 ## General
 
-- Create code blocks by adding empty lines where necessary for readability / be able to reason about segments of the code. Code blocks are always more than 1 line.
-- Code files should never be 500+ lines long.
+- Create code blocks by adding empty lines where necessary for readability / be able to reason about blocks of the code. Code blocks are always more than 1 line.
+- Code files should never be 700+ lines long.
 - Do not create AGENTS.md in projects without user consent
-- When writing READMEs, write for an experienced developer encountering this repo. Include only what they need to understand, run, and use it. Prefer verified commands over prose. Omit empty or conventional sections. Don’t repeat information. Target 60 lines; exceed that only for necessary details.
+- When you create a project, add a README with very light content. In particular I don't want you to update the README for every new feature done.
 - When you make a commit, don't include a large description
 - Be skeptical of adding new dependencies, prefer reimplementing small utilities yourself instead.
 - For changelogs and release notes, summarize outcomes for users, not the implementation. State the main benefit and any important behavior change; omit secondary improvements and technical details unless users need them to act. Completeness is not the goal.
+- When creating a Containerfile, always make it run as non-root, and try to use multi-stage builds for languages that can be compiled statically.
+- Be skeptical of adding new dependencies, prefer reimplementing small utilities yourself instead.
 
 ## Comments
 
@@ -30,19 +32,9 @@ metadata:
 
 ## Editing the codebase
 
-- After changing or removing behavior, check for newly unused code and resources, to maintain consistency across the codebase.
-- Treat corrections as authoritative throughout the change. Update implementation, output, tests, and terminology—not just the explanation.
-- Consistency is very important, e.g. when modifying a magic value variable, modify it in all related places.
+- When applying a fix/correction, or modifying a magic value variable, modify/delete corresponding elements it in all related places.
 - Do not duplicate, e.g. do not put an env var default value in multiple places
 - Tests must be meaningful, not every condition/small feature needs a unit test.
-
-## DevOps
-- When creating a Containerfile, always make it run as non-root, and try to use multi-stage builds for languages that can be compiled statically.
-
-## Dependencies and release notes
-
-- Be skeptical of adding new dependencies, prefer reimplementing small utilities yourself instead.
-- For changelogs and release notes, summarize outcomes for users, not the implementation. Group related work into one short entry. State the main benefit and any important behavior change; omit secondary improvements and technical details unless users need them to act. Completeness is not the goal.
 
 # High-priority
 
