@@ -1,6 +1,6 @@
 ---
 name: coding-preferences
-description: Apply the user's general coding and repository preferences whenever doing software development work, including editing, reviewing, testing, refactoring, or code-related things. Load this skill for all coding tasks, even when the user does not explicitly mention preferences.
+description: Apply the user's general coding preferences. Load whenever reading or writing code.
 metadata:
   author: iTrooz
 ---
@@ -38,5 +38,5 @@ metadata:
 
 # High-priority
 
-- YOU KEEP SKIPPING THIS ONE, DON'T: you MUST do the smallest changes that satisfies the user request (you MUST minimize diffs), and you MUST preserve existing unrelated behavior.
+-you MUST minimize diffs, see skill reduce-diffs
 - In existing codebases, while acting on the user's request, you must REUSE EXISTING CONVENTIONS. If repository has an established convention of doing X, do X, disregard the coding rules if necessary.
