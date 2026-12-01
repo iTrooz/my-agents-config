@@ -1,14 +1,18 @@
 ---
 name: reduce-diffs
-description: Load when the user asks you to reduce the diffs you produced while coding
+description: Load when coding or when the user asks you to reduce the diffs you produced while coding
 metadata:
   author: iTrooz
 ---
 
-Your goal is to reduce the diffs in the code you produced. This is because the user will review every diff
-Here is a NON-EXHAUSTIVE list of what to look for:
+Your goal is to produce small, upstreamable diffs for the code you produced. This is because the user will review every diff and upstream them.
+
+Some NON-EXHAUSTIVE rules:
+- Go out of your way to make sure the diffs are focused and minimal.
+- The user doesn't like additions in diffs, but deletions are okay, especially when removing the old implementation of a feature you're overhauling.
 - Don't edit existing comments for no reason
 - Don't refactor without a good reason
+- DO NOT introduce new behaviour or produce unecessary diffs for the thing you are working on.
 
 What another agent said:
 - Measure before editing. Identify the intended base (HEAD for uncommitted work, the merge base for a branch review). Record insertions and deletions, and account for staged and untracked files. Don’t stage files just to count them.
