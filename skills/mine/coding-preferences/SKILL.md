@@ -23,7 +23,7 @@ metadata:
 
 - Add a small comment above every module/class/function/etc.., and complicated code blocks
 - Keep comments minimal. Explain why only when it isn't obvious from the code; don't describe implementation details or restate what the code does.
-- Comments should not leak details specific to a debugging session, e.g. if you create a helper to fix a bug with file selection, do not put "fixes the bug I found with a **.md** file", the "md" is too specific and confusing for people later. Another example: don't use paths like /tmp/opencode in projects, because it is opencode specific stuff.
+- Comments should not leak details specific to a coding session, e.g. do not put "fixes the bug I found with the /tmp/test.md file", this is too specific and confusing for people later. Another example: don't use paths like /tmp/opencode in projects, because it is opencode specific stuff.
 
 ## Architecture and scope
 
