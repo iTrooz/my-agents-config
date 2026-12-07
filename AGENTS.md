@@ -18,4 +18,4 @@ General instructions:
 - If you need to run commands/tool calls back to back, **ALWAYS** chain them using `&&` or CodeMode MCP, because you have a VERY high TTFT after a tool call.
 - HEAVILY Prefer using the local directory rather than /tmp, and YOU MUST write to the same folders an user would, e.g. when building software.
 - When you launch commands with a timeout >5min, you must check on them every 5 minutes by using a 'sleep 5m' command, they may be blocked.
-- Never interact with git's staging feature. The user is always putting files to and from staged.
+- Never interact with git's staging feature except when doing a commit. The user is always putting files to and from staged.
