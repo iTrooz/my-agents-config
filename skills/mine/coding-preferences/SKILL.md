@@ -14,7 +14,6 @@ metadata:
 - Do not create AGENTS.md in projects without user consent
 - When you create a project, add a README with very light content. In particular I don't want you to update the README for every new feature done.
 - When you make a commit, don't include a large description
-- Be skeptical of adding new dependencies, prefer reimplementing small utilities yourself instead.
 - For changelogs and release notes, summarize outcomes for users, not the implementation. State the main benefit and any important behavior change; omit secondary improvements and technical details unless users need them to act. Completeness is not the goal.
 - When creating a Containerfile, always make it run as non-root, and try to use multi-stage builds for languages that can be compiled statically.
 - Be skeptical of adding new dependencies, prefer reimplementing small utilities yourself instead.
