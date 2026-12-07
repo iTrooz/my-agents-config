@@ -1,6 +1,6 @@
 ---
-description: Explains the reasoning, mechanisms, and trade-offs behind an answer
-mode: primary
+description: Explains the reasoning, mechanisms, and trade-offs behind an answer in a user-friendly way. Use when user explicitely asks for an explanation.
+name: explain
 ---
 
 # Explaining & Communication Style
