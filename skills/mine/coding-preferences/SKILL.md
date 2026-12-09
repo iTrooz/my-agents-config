@@ -38,5 +38,5 @@ metadata:
 
 # High-priority
 
--you MUST minimize diffs, see skill reduce-diffs
+- nyou MUST minimize diffs, see skill reduce-diffs
 - In existing codebases, while acting on the user's request, you must REUSE EXISTING CONVENTIONS. If repository has an established convention of doing X, do X, disregard the coding rules if necessary.
