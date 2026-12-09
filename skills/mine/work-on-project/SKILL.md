@@ -1,5 +1,5 @@
 ---
-name: iterate-on-project
+name: work-on-project
 description: Use when the user asks you to do a fix/feat on a project
 ---
 
